@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhupender Singh - Software Designer & Gaming Enthusiast</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader">
+            <div class="loader-text">Loading...</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#hobbies" class="nav-link">Hobbies</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#dashboard" class="nav-link">Performance</a>
+                <a href="#photography" class="nav-link">Photography</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-brand">Akuma.co</div>
+        </div>
+    </nav>
+    
+    <!-- Side Navigation -->
+    <div class="side-nav">
+        <a href="#home" class="side-nav-link">Home</a>
+        <a href="#about" class="side-nav-link">About</a>
+        <a href="#hobbies" class="side-nav-link">Hobbies</a>
+        <a href="#projects" class="side-nav-link">Projects</a>
+        <a href="#dashboard" class="side-nav-link">Performance</a>
+        <a href="#photography" class="side-nav-link">Photography</a>
+        <a href="#contact" class="side-nav-link">Contact</a>
+    </div>
+
+
+
+
+
+
+
+
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <video autoplay muted loop class="hero-video">
+                <source src="video/1.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="floating-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-left">
+                <h1 class="hero-name">Bhupender Singh</h1>
+            </div>
+            <div class="hero-right">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-background">
+            <img src="photo/hobbies/3.jpg" alt="Background" class="about-bg-image">
+            <div class="about-overlay"></div>
+        </div>
+        <div class="about-container">
+            <div class="about-content">
+                <div class="about-left">
+                    <div class="about-badge">About Me</div>
+                    <h2 class="about-title">Crafting Digital Experiences</h2>
+                    <p class="about-description">
+                        Software engineer passionate about building intelligent systems that solve real-world problems. 
+                        Combining technical expertise with creative vision.
+                    </p>
+                </div>
+                <div class="about-right">
+                    <div class="stats-mini">
+                        <div class="stat-mini">
+                            <span class="stat-number-mini">50+</span>
+                            <span class="stat-label-mini">Projects</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-number-mini">3+</span>
+                            <span class="stat-label-mini">Years</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-number-mini">Top 10K</span>
+                            <span class="stat-label-mini">Asia Rank</span>
+                        </div>
+                    </div>
+                    <div class="skills-preview">
+                        <div class="skill-tag">Python</div>
+                        <div class="skill-tag">React</div>
+                        <div class="skill-tag">AI/ML</div>
+                        <div class="skill-tag">IoT</div>
+                        <div class="skill-tag">Computer Vision</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="hobbies-section">
+        <div class="container">
+            <h2 class="section-title">Hobbies</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-card gaming-card" onclick="window.open('https://tracker.gg/valorant/profile/riot/Akuma%23Dern/overview?platform=pc&playlist=competitive&season=ac12e9b3-47e6-9599-8fa1-0bb473e5efc7', '_blank')">
+                    <div class="hobby-slideshow">
+                        <img src="photo/hobbies/6.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/7.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/8.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/10.jpg" class="hobby-slide">
+                        <div class="hobby-overlay">
+                            <h3>Gaming</h3>
+                            <p>Professional esports player, ranked top 10K in Asia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hobby-card cinema-card" onclick="window.open('https://share.google/TKPCSg8hJUuq6Ptlw', '_blank')">
+                    <div class="hobby-slideshow">
+                        <img src="photo/hobbies/9.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/11.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/13.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/15.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/14.jpg" class="hobby-slide">
+                        <div class="hobby-overlay">
+                            <h3>Cinema</h3>
+                            <p>Film enthusiast exploring diverse storytelling</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-slideshow">
+                        <img src="photo/hobbies/21.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/23.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/24.jpg" class="hobby-slide">
+                        <div class="hobby-overlay">
+                            <h3>Motorsports</h3>
+                            <p>Formula 1, NASCAR, Le Mans, MotoGP fan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hobby-card music-card" onclick="window.open('https://music.youtube.com/playlist?list=PLFgo1IPJwu8mrWvurwqcbUNpWe-Fhiiur&si=bGhnr47FiJzr-THU', '_blank')">
+                    <div class="hobby-slideshow">
+                        <img src="photo/hobbies/16.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/17.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/18.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/19.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/20.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/22.jpg" class="hobby-slide">
+                        <img src="photo/hobbies/12.jpg" class="hobby-slide">
+                        <div class="hobby-overlay">
+                            <h3>Music</h3>
+                            <p>Exploring various genres and soundscapes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image hotel"></div>
+                    <div class="project-content">
+                        <h3>Hotel Management System</h3>
+                        <p>Full-stack application with comprehensive booking, room management, billing, and admin dashboard features.</p>
+                        <div class="tech-tags">
+                            <span>Full-Stack</span>
+                            <span>Backend</span>
+                            <span>Frontend</span>
+                            <span>Database</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image face-recognition"></div>
+                    <div class="project-content">
+                        <h3>Face Recognition Attendance</h3>
+                        <p>Computer vision system that automates attendance tracking using advanced ML models and OpenCV.</p>
+                        <div class="tech-tags">
+                            <span>OpenCV</span>
+                            <span>Python</span>
+                            <span>ML Models</span>
+                            <span>Computer Vision</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image student-management"></div>
+                    <div class="project-content">
+                        <h3>Student Management System</h3>
+                        <p>Comprehensive system with automated attendance, report generation, and AI chatbot assistant named Pipo.</p>
+                        <div class="tech-tags">
+                            <span>Web Stack</span>
+                            <span>AI Integration</span>
+                            <span>Chatbot</span>
+                            <span>Automation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image iot"></div>
+                    <div class="project-content">
+                        <h3>IoT Projects Collection</h3>
+                        <p>Multiple embedded systems projects using Arduino and ESP32, including smart sensors and automation systems.</p>
+                        <div class="tech-tags">
+                            <span>Arduino</span>
+                            <span>ESP32</span>
+                            <span>IoT</span>
+                            <span>Embedded Systems</span>
+                        </div>                        <div class="mobile-menu">
+                            <a href="#home" class="mobile-link" onclick="scrollToSection('home')">Home</a>
+                            <a href="#about" class="mobile-link" onclick="scrollToSection('about')">About</a>
+                            <a href="#hobbies" class="mobile-link" onclick="scrollToSection('hobbies')">Hobbies</a>
+                            <a href="#projects" class="mobile-link" onclick="scrollToSection('projects')">Projects</a>
+                            <a href="#dashboard" class="mobile-link" onclick="scrollToSection('dashboard')">Performance</a>
+                            <a href="#photography" class="mobile-link" onclick="scrollToSection('photography')">Photography</a>
+                            <a href="#contact" class="mobile-link" onclick="scrollToSection('contact')">Contact</a>
+                        </div>                        function scrollToSection(sectionId) {
+                            const element = document.getElementById(sectionId);
+                            if (element) {
+                                element.scrollIntoView({ behavior: 'smooth' });
+                            }
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Dashboard -->
+    <section id="dashboard" class="dashboard-section">
+        <header class="dashboard-header">
+            <h2>Performance Dashboard</h2>
+        </header>
+        <section class="dashboard-container">
+            <div>
+                <ul class="dashboard-group">
+                    <li class="dashboard-item">
+                        <div class="dashboard-card progress-card">
+                            <div class="card-header">
+                            </div>
+                            <div class="card-content">
+                                <h3 style="margin-bottom: 30px; font-size: 24px; font-weight: bold; color: #ffffff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); font-family: 'Archivo Black', sans-serif;">Skills Progress</h3>
+                                <div class="skills-list">
+                                    <div class="skill-item">
+                                        <span class="skill-name">Java</span>
+                                        <div class="skill-bar">
+                                            <div class="skill-fill" style="width: 85%"></div>
+                                        </div>
+                                        <span class="skill-percent">85%</span>
+                                    </div>
+                                    <div class="skill-item">
+                                        <span class="skill-name">Python</span>
+                         n               <div class="skill-bar">
+                                            <div class="skill-fill" style="width: 80%"></div>
+                                        </div>
+                                        <span class="skill-percent">80%</span>
+                                    </div>
+                                    <div class="skill-item">
+                                        <span class="skill-name">IoT</span>
+                                        <div class="skill-bar">
+                                            <div class="skill-fill" style="width: 60%"></div>
+                                        </div>
+                                        <span class="skill-percent">60%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>#001</h3>
+                    </li>
+                    <li class="dashboard-item">
+                        <div class="dashboard-card device-card">
+                            <div class="card-header">
+                            </div>
+                            <div class="card-content">
+                                <h3 style="margin-bottom: 30px; font-size: 24px; font-weight: bold; color: #ffffff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); font-family: 'Archivo Black', sans-serif;">Device Analytics</h3>
+                                <div class="device-chart">
+                                    <div class="device-bars">
+                                        <div class="bar" style="height: 60%"></div>
+                                        <div class="bar" style="height: 80%"></div>
+                                        <div class="bar" style="height: 45%"></div>
+                                        <div class="bar" style="height: 90%"></div>
+                                        <div class="bar" style="height: 70%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>#002</h3>
+                    </li>
+                    <li class="dashboard-item">
+                        <div class="dashboard-card performance-card">
+                            <div class="card-header">
+                            </div>
+                            <div class="card-content">
+                                <h3 style="margin-bottom: 30px; font-size: 24px; font-weight: bold; color: #ffffff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); font-family: 'Archivo Black', sans-serif;">Performance</h3>
+                                <div class="performance-metric">
+                                    <div class="metric-value">+58k</div>
+                                    <div class="metric-label">Efficiency</div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>#003</h3>
+                    </li>
+                    <li class="dashboard-item">
+                        <div class="dashboard-card analytics-card">
+                            <div class="card-header">
+                            </div>
+                            <div class="card-content">
+                                <h3 style="margin-bottom: 30px; font-size: 24px; font-weight: bold; color: #ffffff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); font-family: 'Archivo Black', sans-serif;">Analytics</h3>
+                                <div class="analytics-number">
+                                    <span class="big-number">4K+</span>
+                                    <span class="number-label">Data Points</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>#004</h3>
+                    </li>
+                    <li class="dashboard-item">
+                        <div class="dashboard-card balance-card">
+                            <div class="card-header">
+                            </div>
+                            <div class="card-content">
+                                <h3 style="margin-bottom: 30px; font-size: 24px; font-weight: bold; color: #ffffff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); font-family: 'Archivo Black', sans-serif;">Balance</h3>
+                                <div class="balance-display">
+                                    <div class="balance-gauge">
+                                        <div class="gauge-fill" style="width: 78%"></div>
+                                        <div class="gauge-value">78%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>#005</h3>
+                    </li>
+                    <li class="dashboard-item">
+                        <div class="dashboard-card weekly-card">
+                            <div class="card-header">
+                            </div>
+                            <div class="card-content">
+                                <h3 style="margin-bottom: 30px; font-size: 24px; font-weight: bold; color: #ffffff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); font-family: 'Archivo Black', sans-serif;">Weekly Report</h3>
+                                <div class="weekly-summary">
+                                    <div class="summary-item">
+                                        <span class="summary-number">5K+</span>
+                                        <span class="summary-label">Activities</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>#006</h3>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <footer class="dashboard-footer">
+            <p>Performance metrics and analytics</p>
+        </footer>
+    </section>
+    <div class="dashboard-progress"></div>
+
+    <!-- Photography Section -->
+    <article id="photography" class="photography-section">
+        <header class="photography-header">
+            <h2>Photography</h2>
+        </header>
+        <section class="img-group-container">
+            <div>
+                <ul class="img-group">
+                    <li class="img-container">
+                        <img src="photo/Gallery/1.jpg" />
+                        <h3>#001</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/2.jpg" />
+                        <h3>#002</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/3.jpg" />
+                        <h3>#003</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/4.jpg" />
+                        <h3>#004</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/5.jpg" />
+                        <h3>#005</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/6.jpg" />
+                        <h3>#006</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/7.jpg" />
+                        <h3>#007</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/8.jpg" />
+                        <h3>#008</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/9.jpg" />
+                        <h3>#009</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/10.jpg" />
+                        <h3>#010</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/11.jpg" />
+                        <h3>#011</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/12.jpg" />
+                        <h3>#012</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/13.jpg" />
+                        <h3>#013</h3>
+                    </li>
+                    <li class="img-container">
+                        <img src="photo/Gallery/14.jpg" />
+                        <h3>#014</h3>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <footer class="photography-footer">
+            <p>Photography Collection</p>
+        </footer>
+    </article>
+
+
+
+
+    <section id="contact" class="contact-section">
+        <div class="contact-background">
+            <video autoplay muted loop class="contact-video">
+                <source src="video/1.mp4" type="video/mp4">
+            </video>
+            <div class="contact-overlay"></div>
+        </div>
+        <div class="contact-container">
+            <div class="contact-main">
+                <h1 class="contact-title">Thank you for<br>your time</h1>
+                <div class="contact-subtitle">Let's work togehter</div>
+            </div>
+            <div class="contact-details">
+                <div class="contact-social">
+                    <div class="social-handle">@BhupenderSingh</div>
+                    <div class="social-platform">GitHub</div>
+                </div>
+                <div class="contact-tags">
+                    <div class="contact-tag">Bhupender Singh</div>
+                    <div class="contact-tag">Full-Stack Development</div>
+                    <div class="contact-tag">AI/ML Engineering</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-icon">🎮</span>
+                    <span>Akuma.co</span>
+                </div>
+                <p class="footer-tagline">Building intelligent systems with code and creativity.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <a href="#home" class="footer-link">Home</a>
+                    <a href="#about" class="footer-link">About</a>
+                    <a href="#projects" class="footer-link">Projects</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <a href="https://github.com/bhupender" class="footer-link">GitHub</a>
+                    <a href="https://linkedin.com/in/bhupender" class="footer-link">LinkedIn</a>
+                    <a href="mailto:bhupender@example.com" class="footer-link">Email</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2024 Bhupender Singh. All rights reserved.</span>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
